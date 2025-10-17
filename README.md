@@ -1,7 +1,7 @@
-# [Tu Nombre Completo]
+# [Juan Angel Tapia]
 ### Magíster en Economía Aplicada | Data & Process Optimization
 
-Profesional altamente enfocado en la **optimización de procesos** y la **toma de decisiones estratégicas basadas en datos**. Poseo una sólida base multidisciplinaria en Administración, Finanzas y Economía, con experiencia en gestión operativa, e-commerce, y consultoría.
+Profesional altamente enfocado en la **optimización de procesos** y la **toma de decisiones estratégicas basadas en datos**. Poseo una sólida base multidisciplinaria en Administración, Finanzas y Economía, con experiencia en gestión operativa, e-commerce, y consultoría a pymes.
 
 ---
 
