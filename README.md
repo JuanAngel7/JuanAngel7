@@ -1,16 +1,27 @@
-## Hi there 👋
+# [Tu Nombre Completo]
+### Magíster en Economía Aplicada | Data & Process Optimization
 
-<!--
-**JuanAngel7/JuanAngel7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profesional altamente enfocado en la **optimización de procesos** y la **toma de decisiones estratégicas basadas en datos**. Poseo una sólida base multidisciplinaria en Administración, Finanzas y Economía, con experiencia en gestión operativa, e-commerce, y consultoría.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Habilidades Técnicas
+
+| Área | Herramientas y Lenguajes |
+| :--- | :--- |
+| **Análisis de Datos** | **Python** (Pandas, NumPy), **R**, SQL, Stata |
+| **Visualización** | **Power BI**, Looker Studio, Matplotlib |
+| **Automatización** | Python (APIs), Excel **VBA** |
+| **Plataformas** | GitHub, Microsoft Office, Google Suite |
+
+---
+
+## 💡 Intereses Profesionales
+
+* **Optimización de Procesos:** Aplicar el análisis de datos para mejorar la eficiencia logística y operativa (ej. JIT, dropshipping).
+* **Ciencia de Datos Aplicada:** Modelado económico y financiero para la toma de decisiones.
+* **Desarrollo de Herramientas Digitales:** Creación de cuadros de mando y sistemas de gestión financiera/contable.
+
+---
+
+➡️ [Mi Perfil de LinkedIn] (https://www.linkedin.com/in/tu-perfil)
